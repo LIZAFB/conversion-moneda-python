@@ -1,0 +1,41 @@
+Perdiendo dinero
+calculos a mano en conversion
+dolar y euro a peso mexicano
+
+reducir errores de calculo
+eficiencia
+precision
+falta sistema automatizado
+variabilidad
+
+Criterio: reducción de los errores
+minimizar perdidas
+
+
+Algorithm
+
+Search the current euro and dollar currency value
+Ask the user conversion type
+Solicitar el monto a convertir
+Make the conversion
+Inform the user the resultado
+
+Start 
+
+1.
+
+Define exchange_rate_eur_mx = 23.70
+
+Define exchange_rate_usd_mx = 20.70
+
+2. Mostrar mensjae ingrese la moneda origen para la conversión
+3. Ask the user the conversion value Euro a mx and Dollar a mx
+5. Realizar la conversión using the exchange exchange_rate_eur_mx
+
+Si tipo_cambio  == "EUR"    
+calcular el resultado = monto_convertir * exchange_rate_eur_mx 
+Sino si tipo_cambio == "USD"
+calcular resultado = monto_convertir * exchange_rate_usd_mx 
+Mostrar el resultado de la conversión de USD a MX
+Sino 
+    Mostrar "No está disponible esta moneda"
